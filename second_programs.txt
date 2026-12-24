@@ -1,0 +1,6 @@
+bm940 (bitmap shift-OR, trial-division generator):
+r=3 X=10..10^9: 6, 54, 632, 7011, 78481, 847375, 8881821, 91629415, 935293507
+r=4 X=10..10^9: 4, 28, 400, 5627, 72194, 859314, 9503105, 98712504, 997405621
+r=5 X=10^6..10^8: 857993, 9726575, 99647566
+np940.py (numpy boolean shifts): r=3 to 10^8 and r=4 to 10^8 identical to the above.
+b940.py (sympy brute force): r=3 and r=4 at X=10^5 identical (78481, 72194).
